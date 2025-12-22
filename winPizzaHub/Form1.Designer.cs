@@ -139,11 +139,11 @@ namespace winPizzaHub
             // 
             this.label6.AutoSize = true;
             this.label6.Dock = System.Windows.Forms.DockStyle.Right;
-            this.label6.Location = new System.Drawing.Point(505, 31);
+            this.label6.Location = new System.Drawing.Point(348, 31);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(171, 27);
+            this.label6.Size = new System.Drawing.Size(328, 27);
             this.label6.TabIndex = 1;
-            this.label6.Text = "ФИО студента";
+            this.label6.Text = "Трифонова Инна Андреевна";
             // 
             // pictureBox3
             // 
