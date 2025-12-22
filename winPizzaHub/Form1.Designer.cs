@@ -121,7 +121,7 @@ namespace winPizzaHub
             this.groupBox2.Size = new System.Drawing.Size(679, 200);
             this.groupBox2.TabIndex = 3;
             this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "НАЗВАНИЕ ПИЦЦЫ";
+            this.groupBox2.Text = "Пицца по-апулийски";
             this.groupBox2.Enter += new System.EventHandler(this.groupBox2_Enter);
             // 
             // label5
