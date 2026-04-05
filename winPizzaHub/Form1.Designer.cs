@@ -142,7 +142,7 @@ namespace winPizzaHub
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(584, 117);
             this.label5.TabIndex = 2;
-            this.label5.Text = "dcdckdjdcdcdc";
+            this.label5.Text = "dcdппппппckdjdcdcdc";
             // 
             // label6
             // 
