@@ -152,7 +152,7 @@ namespace winPizzaHub
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(207, 33);
             this.label6.TabIndex = 1;
-            this.label6.Text = "";
+            this.label6.Text = "Макарычев Александр Сергеевич";
             // 
             // pictureBox3
             // 
