@@ -128,7 +128,7 @@ namespace winPizzaHub
             this.groupBox2.Location = new System.Drawing.Point(50, 439);
             this.groupBox2.Margin = new System.Windows.Forms.Padding(3, 3, 3, 30);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(700, 310);
+            this.groupBox2.Size = new System.Drawing.Size(700, 263);
             this.groupBox2.TabIndex = 3;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Пицца «Четыре сыра» (Quattro Formaggi)";
@@ -140,9 +140,11 @@ namespace winPizzaHub
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label5.Location = new System.Drawing.Point(182, 71);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(495, 227);
+            this.label5.Size = new System.Drawing.Size(495, 180);
             this.label5.TabIndex = 2;
-            this.label5.Text = "Текст. Описание пиццы соглано Вашему Варианту. Два, три предложения";
+            this.label5.Text = "Пицца 4 сыра (Quattro Formaggi) — это классическая итальянская пицца, знаменитая " +
+    "своим насыщенным сырным вкусом, создаваемым комбинацией четырех разных видов сыр" +
+    "а на тонком тесте. ";
             // 
             // label6
             // 
@@ -156,7 +158,7 @@ namespace winPizzaHub
             // 
             // pictureBox3
             // 
-            this.pictureBox3.Image = global::winPizzaHub.Properties.Resources.template;
+            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
             this.pictureBox3.Location = new System.Drawing.Point(6, 28);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(160, 160);
