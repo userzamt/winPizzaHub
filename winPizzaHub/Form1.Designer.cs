@@ -84,7 +84,7 @@ namespace winPizzaHub
             this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.label5.Location = new System.Drawing.Point(189, 71);
+            this.label5.Location = new System.Drawing.Point(222, 101);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(1021, 319);
             this.label5.TabIndex = 2;
@@ -103,9 +103,9 @@ namespace winPizzaHub
             // pictureBox3
             // 
             this.pictureBox3.Image = global::winPizzaHub.Properties.Resources.pizza1;
-            this.pictureBox3.Location = new System.Drawing.Point(6, 28);
+            this.pictureBox3.Location = new System.Drawing.Point(6, 67);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(160, 160);
+            this.pictureBox3.Size = new System.Drawing.Size(210, 178);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox3.TabIndex = 0;
             this.pictureBox3.TabStop = false;
